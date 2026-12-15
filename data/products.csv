@@ -1,0 +1,13 @@
+product_id,product_name,category,unit_cost,unit_price
+1,Wireless Headphones,Electronics,180,349
+2,Smartphone Case,Electronics,25,79
+3,Laptop Stand,Electronics,90,189
+4,Running Shoes,Fashion,220,449
+5,Cotton Hoodie,Fashion,110,249
+6,Sunglasses,Fashion,60,159
+7,Coffee Maker,Home,240,499
+8,Desk Lamp,Home,70,169
+9,Yoga Mat,Sports,55,139
+10,Water Bottle,Sports,30,89
+11,Skincare Set,Beauty,95,229
+12,Hair Dryer,Beauty,130,279
